@@ -54,14 +54,14 @@ Short, topic-focused notes for the CompTIA Tech+ certification, organized by sec
 | 4 | Data Storage and Sharing | [Notes](notes/04-data-storage-and-sharing.md) |
 | 5 | Understanding Operating Systems | [Notes](notes/05-understanding-operating-systems.md) |
 | 6 | Managing Files | [Notes](notes/06-managing-files.md) |
-| 7 | Using and Managing Application Software | Comming Soon |
-| 8 | Setting Up and Configuring a Mobile Device | Comming Soon |
-| 9 | Configuring Network and Internet Connectivity | Comming Soon |
-| 10 | Network and Security Concepts | Comming Soon |
-| 11 | Behavioral Security | Comming Soon |
-| 12 | IT Troubleshooting | Comming Soon |
-| 13 | Understanding Databases | Comming Soon |
-| 14 | Developing and Implementing Software | Comming Soon |
+| 7 | Using and Managing Application Software | [Notes](notes/07-using-and-managing-application-software.md) |
+| 8 | Setting Up and Configuring a Mobile Device | [Notes](notes/08-setting-up-and-configuring-a-mobile-device.md) |
+| 9 | Configuring Network and Internet Connectivity | [Notes](notes/09-configuring-network-and-internet-connectivity.md) |
+| 10 | Network and Security Concepts | [Notes](notes/10-network-and-security-concepts.md) |
+| 11 | Behavioral Security | [Notes](notes/11-behavioral-security.md) |
+| 12 | IT Troubleshooting | [Notes](notes/12-it-troubleshooting.md) |
+| 13 | Understanding Databases | [Notes](notes/13-understanding-databases.md) |
+| 14 | Developing and Implementing Software | [Notes](notes/14-developing-and-implementing-software.md) |
 
 ## Practice Exams
 
