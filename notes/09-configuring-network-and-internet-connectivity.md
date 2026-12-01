@@ -44,8 +44,6 @@ An IP address gets information to the right device, but ports are also needed to
 
 Proper routing of data to the right device is needed whether on a LAN or a WAN. It is done with networking devices: routers, switches, and modems.
 
----
-
 ## Understanding Network Hardware
 
 ### Cabling
@@ -73,8 +71,6 @@ Raw cable (example: a box of Cat5e) has no ends, so the length can be customized
 | Switch | Connects multiple devices on a LAN (computers, printers, servers); lets packets pass from device to device |
 | Firewall | Deters bad network traffic like a wall deters fire; opens and closes specific ports to allow or disallow traffic in and out; uses an access control list (ACL) to define allowed traffic; big security feature, everyone should consider one; example: EdgeRouter X |
 | Access point (AP) | Connects wifi devices to the wired network; carries the network to areas without cables |
-
----
 
 ## Going High Speed
 
@@ -121,8 +117,6 @@ Downloading huge 4K video files at the same time: wired wins.
 Wireless (Wi-Fi) generally comes in second to wired, but the freedom to roam is nice.
 
 Cellular: towers handle hundreds of users, mobility is the biggest benefit. Example: traveling to a gaming convention, cellular wins on the trip, Wi-Fi once you arrive.
-
----
 
 ## Practical (no notes needed)
 
