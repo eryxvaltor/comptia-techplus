@@ -11,8 +11,6 @@ Applications enable the usual tasks: word processing, web surfing, downloading a
 
 Other categories: productivity tools, exploration programs, music and picture apps, games, exercise, movie making. Virtual reality tools point toward the Holodeck from Star Trek.
 
----
-
 ## Managing Applications
 
 A typical application has three stages: install, maintain (patch and keep up to date), uninstall.
@@ -41,8 +39,6 @@ Developers update features, fix problems, and add security patches for vulnerabi
 - Control Panel > Programs and Features > select the application > Uninstall > confirm
 - Some applications offer an uninstall option in the Start menu, same routine
 
----
-
 ## Applications and Extensions
 
 Operating systems associate specific file types with specific programs. This is called file association. A file has a distinctive icon (example: a W for Microsoft Word), and double-clicking it opens the associated program with the file. It is essential in Windows and used in other operating systems too.
@@ -62,8 +58,6 @@ Windows tracks file association by the file extension, the last part of the file
 | Multimedia | Container/wrapper file holding audio (example: .mp3) and video (example: MPEG-4) | .mp4, .avi, .mov, .mpg |
 
 Check a file's type in Windows: File Explorer > right-click the file > Properties. The Type of file section shows the file type and extension. Right below it is the application used to open the file.
-
----
 
 ## Productivity and Collaboration Software
 
@@ -97,8 +91,6 @@ Update applications as often as possible. Operating systems and browsers are the
 - Good opportunity to schedule updates
 - Update any time there is a bug fix
 
----
-
 ## Browser Features and Configurations
 
 Common browsers: Google Chrome, Microsoft Edge, Firefox, Safari (Mac). All do the same main thing, browse the internet. They differ in menus, settings, available extensions, and compatibility with different websites.
@@ -131,8 +123,6 @@ The default can be changed in settings.
 - Clear cache and browser history periodically
 - Incognito / in private mode: activity is not tracked; in Chrome, three-button menu > New incognito window; nothing is completely private
 - Pop-up blocker: stops annoying or potentially malicious pop-ups; built into most browsers and usually enabled by default; enable or disable in browser menu settings
-
----
 
 ## AI: Common Uses
 
