@@ -5,4 +5,3 @@ Practical, hands-on chapter. No notes needed.
 - Personalizing a tablet
 - Setting up and configuring a mobile device
 - Mobile device usage
-- Chapter quiz (4 questions)
