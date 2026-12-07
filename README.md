@@ -48,22 +48,55 @@ Short, topic-focused notes for the CompTIA Tech+ certification, organized by sec
 
 ## Notes
 
-| # | Section | Notes |
-|---|---------|-------|
-| 1 | How People Use Computers | [Notes](notes/01-how-people-use-computers.md) |
-| 2 | System Hardware | [Notes](notes/02-system-hardware.md) |
-| 3 | Device Ports and Peripherals | [Notes](notes/03-device-ports-and-peripherals.md) |
-| 4 | Data Storage and Sharing | [Notes](notes/04-data-storage-and-sharing.md) |
-| 5 | Understanding Operating Systems | [Notes](notes/05-understanding-operating-systems.md) |
-| 6 | Managing Files | [Notes](notes/06-managing-files.md) |
-| 7 | Using and Managing Application Software | [Notes](notes/07-using-and-managing-application-software.md) |
-| 8 | Setting Up and Configuring a Mobile Device | [Notes](notes/08-setting-up-and-configuring-a-mobile-device.md) |
-| 9 | Configuring Network and Internet Connectivity | [Notes](notes/09-configuring-network-and-internet-connectivity.md) |
-| 10 | Network and Security Concepts | [Notes](notes/10-network-and-security-concepts.md) |
-| 11 | Behavioral Security | [Notes](notes/11-behavioral-security.md) |
-| 12 | IT Troubleshooting | [Notes](notes/12-it-troubleshooting.md) |
-| 13 | Understanding Databases | [Notes](notes/13-understanding-databases.md) |
-| 14 | Developing and Implementing Software | [Notes](notes/14-developing-and-implementing-software.md) |
+### Domain 1.0: IT Concepts and Terminology
+
+| # | Note | Link |
+|---|---|---|
+| 1.1 | Computing Basics | [Open](#) |
+| 1.2 | Notation Systems | [Open](#) |
+| 1.3 | Units of Measure | [Open](#) |
+| 1.4 | Troubleshooting | [Open](#) |
+
+### Domain 2.0: Infrastructure
+
+| # | Note | Link |
+|---|---|---|
+| 2.1 | Computing Devices | [Open](#) |
+| 2.2 | Internal Computing Components | [Open](#) |
+| 2.3 | Storage | [Open](#) |
+| 2.4 | Installing Peripherals | [Open](#) |
+| 2.5 | Input/Output Device Interfaces | [Open](#) |
+| 2.6 | Virtualization and Cloud Technologies | _Coming soon_ |
+| 2.7 | Internet Service Types | _Coming soon_ |
+| 2.8 | TCP/IP Networking | _Coming soon_ |
+| 2.9 | Application Protocols | _Coming soon_ |
+| 2.10 | Network Devices | _Coming soon_ |
+| 2.11 | Wireless Devices | _Coming soon_ |
+
+### Domain 3.0: Applications and Software
+
+| # | Note | Link |
+|---|---|---|
+| 3.1 | _Coming soon_ | _Coming soon_ |
+
+### Domain 4.0: Software Development Concepts
+
+| # | Note | Link |
+|---|---|---|
+| 4.1 | _Coming soon_ | _Coming soon_ |
+
+### Domain 5.0: Data and Database Fundamentals
+
+| # | Note | Link |
+|---|---|---|
+| 5.1 | _Coming soon_ | _Coming soon_ |
+
+### Domain 6.0: Security
+
+| # | Note | Link |
+|---|---|---|
+| 6.1 | _Coming soon_ | _Coming soon_ |
+
 
 ## Practice Exams
 
