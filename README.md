@@ -35,14 +35,16 @@ Short, topic-focused notes for the CompTIA Tech+ certification, organized by sec
 | 5.0 | Data and Database Fundamentals | 12% |
 | 6.0 | Security | 21% |
 
-### What each domain covers
+### What Each Domain Covers
 
-- **IT Concepts and Terminology**: notational systems, units of measure, troubleshooting methodology
-- **Infrastructure**: ports, peripherals, internal components, storage, networking, SOHO setup, mobile devices
-- **Applications and Software**: operating systems, file management, application types, installation, browsers
-- **Software Development Concepts**: programming languages, logic, programming concepts, OOP basics
-- **Data and Database Fundamentals**: database types, SQL, data structures, data handling
-- **Security**: confidentiality/integrity/availability, threats, authentication, encryption, safe behavior
+| Domain | What it covers |
+|---|---|
+| **1.0 IT Concepts and Terminology** | Core computing concepts, number systems, units of measure, and the troubleshooting methodology |
+| **2.0 Infrastructure** | Devices, internal components, storage, peripherals, virtualization and cloud, and networking |
+| **3.0 Applications and Software** | operating systems, file management, application types, installation, browsers |
+| **4.0 Software Development Concepts** | programming languages, logic, programming concepts, OOP basics |
+| **5.0 Data and Database Fundamentals** | database types, SQL, data structures, data handling |
+| **6.0 Security** | confidentiality/integrity/availability, threats, authentication, encryption, safe behavior |
 
 ## Notes
 
