@@ -107,18 +107,33 @@ Practice exams will be added to the [practice-exams](practice-exams/) folder.
 | Practice Exam 1 | Coming soon |
 | Practice Exam 2 | Coming soon |
 
-## Repo Structure
-
-```
 comptia-tech-plus/
 ├── README.md
 ├── notes/
-│   ├── 01-how-people-use-computers.md
-│   ├── ...
-│   └── 14-developing-and-implementing-software.md
+│   ├── 01-it-concepts-and-terminology/
+│   │   ├── 1.1-computing-basics.md
+│   │   ├── 1.2-notation-systems.md
+│   │   ├── 1.3-units-of-measure.md
+│   │   └── 1.4-troubleshooting.md
+│   ├── 02-infrastructure/
+│   │   ├── 2.1-computing-devices.md
+│   │   ├── 2.2-internal-computing-components.md
+│   │   ├── 2.3-storage.md
+│   │   ├── 2.4-installing-peripherals.md
+│   │   ├── 2.5-input-output-device-interfaces.md
+│   │   ├── 2.6-virtualization-and-cloud-technologies.md      (coming soon)
+│   │   ├── 2.7-internet-service-types.md                     (coming soon)
+│   │   ├── 2.8-tcp-ip-networking.md                          (coming soon)
+│   │   ├── 2.9-application-protocols.md                      (coming soon)
+│   │   ├── 2.10-network-devices.md                           (coming soon)
+│   │   └── 2.11-wireless-devices.md                          (coming soon)
+│   ├── 03-applications-and-software/                         (coming soon)
+│   ├── 04-software-development-concepts/                     (coming soon)
+│   ├── 05-data-and-database-fundamentals/                    (coming soon)
+│   └── 06-security/                                          (coming soon)
 └── practice-exams/
     └── README.md
-```
+---
 
 ## Maintainer
 
