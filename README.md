@@ -107,6 +107,8 @@ Practice exams will be added to the [practice-exams](practice-exams/) folder.
 | Practice Exam 1 | Coming soon |
 | Practice Exam 2 | Coming soon |
 
+## Repo Structure
+```
 comptia-tech-plus/
 ├── README.md
 ├── notes/
@@ -133,6 +135,7 @@ comptia-tech-plus/
 │   └── 06-security/                                          (coming soon)
 └── practice-exams/
     └── README.md
+```
 ---
 
 ## Maintainer
