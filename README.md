@@ -48,14 +48,17 @@ Short, topic-focused notes for the CompTIA Tech+ certification, organized by sec
 
 ## Notes
 
-| Domain | Note | Status |
-|---|---|---|
-| 1.0 | [IT Concepts and Terminology](notes/01-it-concepts-and-terminology.md) | ✅ Complete |
-| 2.0 | [Infrastructure](notes/02-infrastructure.md) | 🚧 In progress |
-| 3.0 | [Applications and Software](notes/03-applications-and-software.md) | ⏳ Coming soon |
-| 4.0 | [Software Development Concepts](notes/04-software-development-concepts.md) | ⏳ Coming soon |
-| 5.0 | [Data and Database Fundamentals](notes/05-data-and-database-fundamentals.md) | ⏳ Coming soon |
-| 6.0 | [Security](notes/06-security.md) | ⏳ Coming soon |
+| # | Section | Exam Domain | Note | Status |
+|---|---|---|---|---|
+| 1 | IT Concepts and Terminology | 1.0 | [Open](notes/01-it-concepts-and-terminology.md) | ✅ Complete |
+| 2 | Computing Infrastructure | 2.0 | [Open](notes/02-computing-infrastructure.md) | ✅ Complete |
+| 3 | Cloud Computing and Virtualization | 2.0 | [Open](notes/03-cloud-computing-and-virtualization.md) | ⏳ Coming soon |
+| 4 | Networking Infrastructure | 2.0 | [Open](notes/04-networking-infrastructure.md) | ⏳ Coming soon |
+| 5 | Operating Systems | 3.0 | [Open](notes/05-operating-systems.md) | ⏳ Coming soon |
+| 6 | Software Management | 3.0 | [Open](notes/06-software-management.md) | ⏳ Coming soon |
+| 7 | Software Development | 4.0 | [Open](notes/07-software-development.md) | ⏳ Coming soon |
+| 8 | Data and Database Fundamentals | 5.0 | [Open](notes/08-data-and-database-fundamentals.md) | ⏳ Coming soon |
+| 9 | Security | 6.0 | [Open](notes/09-security.md) | ⏳ Coming soon |
 
 
 ## Practice Exams
@@ -73,11 +76,14 @@ comptia-tech-plus/
 ├── README.md
 ├── notes/
 │   ├── 01-it-concepts-and-terminology.md
-│   ├── 02-infrastructure.md
-│   ├── 03-applications-and-software.md
-│   ├── 04-software-development-concepts.md
-│   ├── 05-data-and-database-fundamentals.md
-│   └── 06-security.md
+│   ├── 02-computing-infrastructure.md
+│   ├── 03-cloud-computing-and-virtualization.md
+│   ├── 04-networking-infrastructure.md
+│   ├── 05-operating-systems.md
+│   ├── 06-software-management.md
+│   ├── 07-software-development.md
+│   ├── 08-data-and-database-fundamentals.md
+│   └── 09-security.md
 └── practice-exams/
     └── README.md
 ```
