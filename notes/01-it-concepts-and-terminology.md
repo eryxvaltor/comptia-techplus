@@ -106,15 +106,62 @@ The CPU is the central brain of the computer. Its internal clock times how quick
 
 ## Notation Systems
 
+Computers can represent the same value in different notation systems. Each system is defined by how many values one position can hold.
+
 | System | Values per Position | Digits |
 |---|---|---|
 | Binary | 2 | 0, 1 |
 | Decimal | 10 | 0-9 |
-| Hexadecimal | 16 | 0-9 and A-F (A-F represent 10-15) |
+| Hexadecimal | 16 | 0-9 and A-F |
 | Octal | 8 | 0-7 |
 
-- Decimal: each added digit multiplies the values by 10 (2 digits = 0-99, 3 digits = 0-999)
-- Octal: sits between binary and hexadecimal in complexity; 8 is a power of 2, which aligns with how computers process bits
+### Binary Notation
+
+The system computers use to store data. Bits hold 1s and 0s.
+
+- Each bit represents one of two values: 0 or 1
+- Each added bit doubles the number of values (2 bits = 4, 3 bits = 8, 8 bits = 256)
+- Recognize it: a value made up of only zeros and ones
+
+### Decimal Notation
+
+The numbering system used in everyday life, based on multiples of 10.
+
+- Each digit can take 10 possible values, 0 to 9
+- 2 digits = 100 values (0 to 99)
+- 3 digits = values from 0 to 999
+- Each added digit increases the number of values by a factor of 10
+- Recognize it: values made up of digits 0 through 9
+
+### Hexadecimal Notation
+
+Less familiar unless you have worked with computer memory.
+
+- Each position holds 16 possible values, 0 to 15
+- Two-digit numbers (10 to 15) can't fit in one position, so letters stand in for them
+- Digits 0-9 represent 0-9
+- Letters A-F represent 10-15
+
+| Letter | Value |
+|---|---|
+| A | 10 |
+| B | 11 |
+| C | 12 |
+| D | 13 |
+| E | 14 |
+| F | 15 |
+
+- Recognize it: letters A through F mixed in with the digits
+- Example: 123 in decimal = 7B in hexadecimal
+
+### Octal Notation
+
+Sits between the simplicity of binary and the complexity of hexadecimal.
+
+- Each position holds 8 possible values, 0 to 7
+- Works well for computers because 8 is a power of 2, which aligns closely with how computers process data using bits
+- Recognize it: digits limited to values between 0 and 7 (may be octal)
+- Example: 123 in decimal = 173 in octal
 
 ### Examples
 
