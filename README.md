@@ -52,13 +52,13 @@ Short, topic-focused notes for the CompTIA Tech+ certification, organized by sec
 |---|---|---|---|---|
 | 1 | IT Concepts and Terminology | 1.0 | [Open](notes/01-it-concepts-and-terminology.md) | ✅ Complete |
 | 2 | Computing Infrastructure | 2.0 | [Open](notes/02-computing-infrastructure.md) | ✅ Complete |
-| 3 | Cloud Computing and Virtualization | 2.0 | [Open](notes/03-cloud-computing-and-virtualization.md) | ⏳ Coming soon |
-| 4 | Networking Infrastructure | 2.0 | [Open](notes/04-networking-infrastructure.md) | ⏳ Coming soon |
-| 5 | Operating Systems | 3.0 | [Open](notes/05-operating-systems.md) | ⏳ Coming soon |
-| 6 | Software Management | 3.0 | [Open](notes/06-software-management.md) | ⏳ Coming soon |
-| 7 | Software Development | 4.0 | [Open](notes/07-software-development.md) | ⏳ Coming soon |
-| 8 | Data and Database Fundamentals | 5.0 | [Open](notes/08-data-and-database-fundamentals.md) | ⏳ Coming soon |
-| 9 | Security | 6.0 | [Open](notes/09-security.md) | ⏳ Coming soon |
+| 3 | Cloud Computing and Virtualization | 2.0 | [Open](notes/03-cloud-computing-and-virtualization.md) | ✅ Complete|
+| 4 | Networking Infrastructure | 2.0 | [Open](notes/04-networking-infrastructure.md) | ✅ Complete |
+| 5 | Operating Systems | 3.0 | [Open](notes/05-operating-systems.md) | ✅ Complete |
+| 6 | Software Management | 3.0 | [Open](notes/06-software-management.md) | ✅ Complete |
+| 7 | Software Development | 4.0 | [Open](notes/07-software-development.md) | ✅ Complete |
+| 8 | Data and Database Fundamentals | 5.0 | [Open](notes/08-data-and-database-fundamentals.md) | ✅ Complete |
+| 9 | Security | 6.0 | [Open](notes/09-security.md) | ✅ Complete |
 
 
 ## Practice Exams
