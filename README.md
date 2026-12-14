@@ -67,11 +67,11 @@ Practice exams will be added to the [practice-exams](practice-exams/) folder.
 
 | Exam | Status |
 |------|--------|
-| Practice Exam 1 | (Open)[https://github.com/eryxvaltor/comptia-techplus/blob/main/practice-exams/comptia_tech_practice_test_1.md] |
-| Practice Exam 2 | Coming soon |
-| Practice Exam 3 | Coming soon |
-| Practice Exam 4 | Coming soon |
-| Practice Exam 5 | Coming soon |
+| Practice Exam 1 | [Open](https://github.com/eryxvaltor/comptia-techplus/blob/main/practice-exams/comptia_tech_practice_test_1.md) |
+| Practice Exam 2 | [Open](https://github.com/eryxvaltor/comptia-techplus/blob/main/practice-exams/comptia_tech_practice_test_2.md) |
+| Practice Exam 3 | [Open](https://github.com/eryxvaltor/comptia-techplus/blob/main/practice-exams/comptia_tech_practice_test_3.md) |
+| Practice Exam 4 | [Open](https://github.com/eryxvaltor/comptia-techplus/blob/main/practice-exams/comptia_tech_practice_test_4.md) |
+| Practice Exam 5 | [Open](https://github.com/eryxvaltor/comptia-techplus/blob/main/practice-exams/comptia_tech_practice_test_5.md) |
 
 ## Repo Structure
 ```
