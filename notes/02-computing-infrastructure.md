@@ -2,7 +2,7 @@
 
 Every computing device performs the four basic operations: input, storage, processing, output. An operating system coordinates them.
 
-### Operating System
+### Operating System 
 
 Software that normally comes preinstalled on a new computer and coordinates everything else the computer does.
 
