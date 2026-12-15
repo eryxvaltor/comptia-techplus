@@ -4,7 +4,7 @@ Software turns computers into the tools needed to get work done. Productivity so
 
 ### Productivity Software
 
-| Type | Examples | Use |
+| Type | Examples | Use | 
 |---|---|---|
 | Word processing | Microsoft Word, Google Docs, Apple Pages | Create, edit, and share written documents (short notes, reports, books) |
 | Spreadsheets | Microsoft Excel, Google Sheets, Apple Numbers | Documents made mostly of numbers organized in tables; sort data, perform calculations, create charts |
