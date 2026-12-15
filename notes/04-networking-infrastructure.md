@@ -3,7 +3,7 @@
 A network connects computer systems together, whether within an office or to the global internet.
 
 | Network | Details |
-|---|---|
+|---|---| 
 | LAN (local area network) | Connects devices in the same building so they can talk to each other and to servers, printers, and other devices in the office |
 | WAN (wide area network) | Connects offices in different locations and connects us to the internet; a LAN connected to a WAN becomes part of the global internet |
 
