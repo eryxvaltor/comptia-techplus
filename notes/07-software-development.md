@@ -2,7 +2,7 @@
 
 Programmers write instructions in a language that looks somewhat like English. The categories differ in how the code is executed.
 
-### Interpreted Languages
+### Interpreted Languages 
 
 The computer reads the developer's actual instructions as it executes them, using software called an interpreter designed for a specific language. Two subcategories:
 
