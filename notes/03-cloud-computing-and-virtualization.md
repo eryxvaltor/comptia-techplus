@@ -3,7 +3,7 @@
 Cloud computing is any case where computing services are delivered to a customer at a remote location over a network. The technology behind it is invisible to the customer.
 
 | Example | What Is Happening |
-|---|---|
+|---|---|  
 | Gmail | Google provides email service over the internet; you just open a browser |
 | Building a server in AWS or Azure | Appears to be your own server, but it is a virtualized server in a massive data center on hardware shared with many other customers |
 | Script that follows up with customers in Salesforce | Your code runs on top of Salesforce's cloud-based platform; Salesforce manages how it executes |
