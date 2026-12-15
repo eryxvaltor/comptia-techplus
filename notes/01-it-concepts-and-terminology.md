@@ -2,7 +2,7 @@
 
 Any computing device does four basic things: input, storage, processing, output.
 
-| Stage | Details |
+| Stage | Details | 
 |---|---|
 | Input | Information provided to the device; from users (keyboard, mouse, tapping the screen, voice), other computers, stored data, or sensors |
 | Storage | Keeps some or all of the input; in memory for quick access, or on a hard drive, cloud storage, or another location for more permanent storage |
