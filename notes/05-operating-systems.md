@@ -2,7 +2,7 @@
 
 The operating system is at the heart of the modern computer. It plays the same role on Windows, macOS, and Linux.
 
-### Two Interfaces
+### Two Interfaces  
 
 - Between you and the computer: translates keystrokes into bits and bytes and displays output on screen
 - Between applications and hardware: gives software the memory, storage, and network access it needs
