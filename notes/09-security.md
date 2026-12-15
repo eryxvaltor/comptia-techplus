@@ -1,4 +1,4 @@
-## The CIA Triad
+## The CIA Triad 
 
 Cybersecurity has three main concerns: confidentiality, integrity, and availability of information. This is remembered as the CIA triangle.
 
