@@ -5,7 +5,7 @@ Information is often one of a business's most valuable assets (product plans, cu
 ### Data vs Information
 
 | Term | Meaning |
-|---|---|
+|---|---| 
 | Data | Raw facts that systems and processes generate and collect; example: a thermometer in a factory recording a temperature every 10 minutes into a spreadsheet, each reading is one fact |
 | Information | Data that has been processed and analyzed and put in the context of the business so it is useful; example: a plot of the temperatures shows the equipment spikes to dangerous levels around 2 p.m. every afternoon |
 
